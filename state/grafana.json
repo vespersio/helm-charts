@@ -3,6 +3,7 @@
   "initialized": true,
   "published": {
     "alloy-crd@1.0.1": "sha256:bae2806cc0b84b279905d6755b6991e0bfb4ee4e4845aa8ae43edc641bda2e8c",
+    "alloy-operator@0.10.0": "sha256:a65f169e7a61c99d803ebb1f1fbaa160a3d5d6bef290652cec8e1c0c1162b97e",
     "alloy-operator@0.6.2": "sha256:64bc875437df75f8f46dfd427801e97e0575f8ea551348f4d6aff57d67362812",
     "alloy-operator@0.6.3": "sha256:077934d4ad137916598674f65b64a163da66330699d9f455ead88f830a46be4d",
     "alloy-operator@0.7.0": "sha256:7038265d50937835e998567db9275a411fcdfa46432bdc4e1afcfee6c3673d36",
@@ -93,6 +94,7 @@
     "mimir-distributed@6.2.0": "sha256:6ef7fd69c66a8006e2346408feef48c47ec86c5675e1f1ef0a2cb5116348cbc6",
     "mimir-distributed@6.2.1": "sha256:20ad72a2d365adc876418a835720f0a0e8a7de9d26acd1310d122c9b9c05ea9f",
     "mimir-distributed@6.2.2": "sha256:1bdf72185d42edc4a68589247011cb8c26dcde928f3878e07d6631868d151a52",
+    "mimir-distributed@6.2.3": "sha256:3793f0d0fbe6a4ee8ba3a9c7f88e858cfa5864d0926ee61e729e1f2200a06e63",
     "mimir-openshift-experimental@2.1.0": "sha256:6b7bacc82b42de36ffe423431088aeabf51af00d31fe144cd3bc06ee0bddd866",
     "oncall@1.16.5": "sha256:7bca60cf446d1963f403f86aa5eafe14020dc8cc9711a664c3917a7d8e437bdc",
     "pdc-agent@0.2.0": "sha256:2303a5f35b28e3e59fd3b709f1cb28b6796259087e527f1c90211ea58d7b8045",
@@ -108,6 +110,7 @@
     "pyroscope@2.4.2": "sha256:fbe2f4b6305c320d083e779e5225ba35629285087d524e150b832839a4e31521",
     "pyroscope@2.4.3": "sha256:c6323144ad1ebf527001b1cb856b5457b33c202f53d26c3286f039506ec62c92",
     "pyroscope@2.4.4": "sha256:7ae278ec3a1bad6779228aacc1f504bec84d5e6dca7a2fcfe009f103761560a7",
+    "pyroscope@2.5.0": "sha256:e223b0476b84c713065fc339848e4da200d0c2bd244675fb9137501bc8452751",
     "rollout-operator@0.50.1": "sha256:788a18eb4a6f3d7f95d6119e60877edef155cdf7139e776ed76ee9abbabc1a38",
     "rollout-operator@0.51.1": "sha256:e4c36ce59a4071885f6f75187145c900a3b6adb187b2013984aaa976d15a1042",
     "rollout-operator@0.52.0": "sha256:f2fef74e62729948446ce6abca6d3762ef91dccf1c8a789277b5292a2d6fd232",
@@ -120,6 +123,7 @@
     "synthetic-monitoring-agent@1.2.1": "sha256:de946c8101727ee234cf8a1a19bb89d07d528ba0f6705d4224bcc07aadd43d2d",
     "synthetic-monitoring-agent@2.0.0": "sha256:8c9c4f43bf0f9818b410da71ed89cd421ca5ba398b63e9853b642677db55ff8c",
     "synthetic-monitoring-agent@2.0.1": "sha256:b81a5eb69e07d691c2cff398303a4c4e1198359ef22e4a5b002a5a6c98fe53e6",
+    "synthetic-monitoring-agent@2.0.2": "sha256:5b6d680bc9059e3df023e952c24dd9e1833555fc75eef05cd6ddeb56bec63c8f",
     "tempo-distributed@1.61.3": "sha256:6db30e45043140b66ba8f4655dd93e175c0c80d30fe26b5b12dd7caa56c8a93b",
     "tempo-vulture@0.10.1": "sha256:5cbd3d12d189fd0bc3bec58dcf8d62de256c72ddd2ba44554b1892b283959a08",
     "tempo@1.24.4": "sha256:f1f6e318d5bca3b5097cb676077796cdf8135beb2c1f71c4d14614ccf9b0081b"
