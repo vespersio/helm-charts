@@ -180,6 +180,7 @@
     "insights-agent@6.35.6": "sha256:6579a21b833193dcb74cd6d1ef8dd2bd6c459901ad45e9e01642582717c2949b",
     "insights-agent@6.36.0": "sha256:82f9b6a29d3a78af63a23578e8aa826dbb13cef2a5142e1c9b5f57610a91c97d",
     "insights-agent@6.37.0": "sha256:f9466d1778ef3ec6cd61ed91f20fc9ab6422e855ad6d597eaef106a8e6cc67d7",
+    "insights-agent@6.37.1": "sha256:6f39f7126aed7526ab63bb6a815d4de55e7324f37ac0019f05fa5b385b61036d",
     "insights-agent@6.4.0": "sha256:54a2003b7ef0a0bfbaee720bb25dee575dbadf0f27bea148250a4372ef307be6",
     "insights-agent@6.5.0": "sha256:cc795bd9d9e6a80ebfa35570202279cfda37c9cc68fbf7dbfb1384cef1cb7fe7",
     "insights-agent@6.6.0": "sha256:3fd7d6e6678c31d3e9b6e8f43e13061717b31981191b413c332bbc71bb49a62c",

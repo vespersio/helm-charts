@@ -3,7 +3,8 @@
   "initialized": true,
   "published": {
     "harbor@1.19.2": "sha256:36d8eeb41b4df1aeff18c9af7709110a2fac2194b491d37957822b3359cd5e9a",
-    "harbor@1.19.4": "sha256:759872bbabaf05524268096b9d551a480d3f6814d13ed08723036e2673859182"
+    "harbor@1.19.4": "sha256:759872bbabaf05524268096b9d551a480d3f6814d13ed08723036e2673859182",
+    "harbor@1.19.5": "sha256:ee2a33740216ef8bd79f994b6b81fbedf0c64480ff40bb146f83475beffa9eb0"
   },
   "skipped": [
     "harbor@1.0.0",
