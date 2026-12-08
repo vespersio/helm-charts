@@ -454,6 +454,7 @@
     "elastic-agent@9.5.5": "sha256:7a728f049a4e2d3909389c500bf4b8872acf1f8060e0b8d2ab4e14a478e32251",
     "elastic-agent@9.5.6": "sha256:76d51b8279d230f7131bdc1313f86c32f8337fd12caef453f8a24ec8ec9ce8e4",
     "elastic-agent@9.5.7": "sha256:8521ba6cd314ba1dfa462af39418484e44211baf1cdb11e90ea2cb8a0ea0a463",
+    "elastic-agent@9.6.0": "sha256:823d48554f5b420146e612c213b15353858ceb57714ac56e7cc6a544711bccbe",
     "elasticsearch@6.4.2": "sha256:a89c7ccf8e950b9786e3fcd0a32c11e3d5b3017fbc4012c54e130613c13e9523",
     "elasticsearch@6.4.3": "sha256:4ecb220d6be5a2f0a0117d55a285aa81f9c62d4f50d5b28244ca67973ef13c3c",
     "elasticsearch@6.5.0": "sha256:3beac6e783f8d36b03cfad8aad449e0c48e2bebf916f9432be830f2f5747757d",
@@ -851,6 +852,7 @@
     "profiling-agent@9.5.5": "sha256:b878d868168861655dd55289d5a1b812e9e7576249020af536b0adacdb76de51",
     "profiling-agent@9.5.6": "sha256:1f49aa3db77bd5d98e147fdec76eb36232612aed65f41500c93f8e572919688a",
     "profiling-agent@9.5.7": "sha256:04bd4c77cf51af39cca010d0756816f57f181e220ec4f23499318fafccb6b5f8",
+    "profiling-agent@9.6.0": "sha256:bd6093e334a96825ea80b2e8ab27f931bdf438de92020bd569aefc03e016331f",
     "profiling-collector@8.12.0": "sha256:90188ec07e505dfd3b38681b14e64572e0e2f8cd8156f7acac961efb86028328",
     "profiling-collector@8.12.1": "sha256:89eaf9b83c97955e263563503ea676275c10a9e6a2ea3a98be973021fe423365",
     "profiling-collector@8.12.2": "sha256:efc1be6f64d31a800efaea6a7967a26ed917ddf7f34583e44502a8e9687bc75b",
@@ -973,6 +975,7 @@
     "profiling-collector@9.5.5": "sha256:32539a930cfd2c38929ad9325926a77fb2f83ece9d189c1fb15e44061d493113",
     "profiling-collector@9.5.6": "sha256:73bb00f20ec8038d39ae463b9c3c1763df7c38ebdd5e58d06f097316f85f4805",
     "profiling-collector@9.5.7": "sha256:e1d5a5fea0579fc83818cc8d22c3df1b27b2fdacabf0a797613b09f1ccb1dfc7",
+    "profiling-collector@9.6.0": "sha256:833c14dbd8baaa609710abf6ffa093697db64ea34f8e1ec05853275de17a0e89",
     "profiling-symbolizer@8.12.0": "sha256:68023b8bef58467eb8840536a42b35cc262a4d0678a8514886e6527fed357aae",
     "profiling-symbolizer@8.12.1": "sha256:75007bb9c9a0aba20843e63e85e91eb8a6d35b7c904e2007bfa1728170c81568",
     "profiling-symbolizer@8.12.2": "sha256:987c22181c7c3c718c6d4d08dd4a6b4d2e0a521bb7c1b636798e7d754f6a2711",
@@ -1094,7 +1097,8 @@
     "profiling-symbolizer@9.5.4": "sha256:22a4965d738bebe79871cb41eab5c5e831f435a2d680691ef7fe9e0c75460377",
     "profiling-symbolizer@9.5.5": "sha256:38d0db01711b8d1e4a6ffb78f441e011896ba9bd945221a1d9803f2447312068",
     "profiling-symbolizer@9.5.6": "sha256:d509aa8c95010276f8c9088d1136563d9f136fb6e425f5f12a096a37aae8f929",
-    "profiling-symbolizer@9.5.7": "sha256:f7b8e68fba048bff1acdec3dadba99edec83e39702521641667b9f91a29e287d"
+    "profiling-symbolizer@9.5.7": "sha256:f7b8e68fba048bff1acdec3dadba99edec83e39702521641667b9f91a29e287d",
+    "profiling-symbolizer@9.6.0": "sha256:b62593ff54c443b4aa026717a4462e49a473de4c443922cacef8bf5ce93118ca"
   },
   "skipped": []
 }
