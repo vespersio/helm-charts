@@ -2,6 +2,7 @@
   "schema": 2,
   "initialized": true,
   "published": {
+    "harbor@1.18.6": "sha256:68d600c24aec42d5b0dae90d0c6ff97e55591d1c16e86f4e355bbbad6bece53f",
     "harbor@1.19.2": "sha256:36d8eeb41b4df1aeff18c9af7709110a2fac2194b491d37957822b3359cd5e9a",
     "harbor@1.19.4": "sha256:759872bbabaf05524268096b9d551a480d3f6814d13ed08723036e2673859182",
     "harbor@1.19.5": "sha256:ee2a33740216ef8bd79f994b6b81fbedf0c64480ff40bb146f83475beffa9eb0",
