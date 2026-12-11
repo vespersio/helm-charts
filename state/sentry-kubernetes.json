@@ -24,7 +24,8 @@
     "sentry@36.2.0": "sha256:3cabab23c60e0c374b6cbe3c447feab7dc9d8df6036245d79286622c1f781236",
     "sentry@37.0.0": "sha256:31c959cd4df6940685519c5e376f9582c043a0fe8ceee0cfd5860e57a1d2e773",
     "sentry@37.0.1": "sha256:2e3cdeda7f806b46a67b195b1252eb77cd805df5fe2224654668578092bc3214",
-    "sentry@37.0.2": "sha256:5f558215ed57ad4ed2f4974aa9fae68decb043bb6d7d3f8f5fc3cf4d5f5ae8fa"
+    "sentry@37.0.2": "sha256:5f558215ed57ad4ed2f4974aa9fae68decb043bb6d7d3f8f5fc3cf4d5f5ae8fa",
+    "sentry@37.1.0": "sha256:049fd551c4d93c0d647f4cb528e4fe81d73a6e5ca3d6dbf5598225e82c6e2c9e"
   },
   "skipped": [
     "clickhouse@1.0.0",
