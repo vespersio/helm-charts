@@ -4,6 +4,7 @@
   "published": {
     "alloy-crd@1.0.1": "sha256:bae2806cc0b84b279905d6755b6991e0bfb4ee4e4845aa8ae43edc641bda2e8c",
     "alloy-operator@0.10.0": "sha256:a65f169e7a61c99d803ebb1f1fbaa160a3d5d6bef290652cec8e1c0c1162b97e",
+    "alloy-operator@0.11.0": "sha256:eba59d06197725ae10fc431da97b7c4df71c4a4a546f602b4b91487af0e2df6c",
     "alloy-operator@0.6.2": "sha256:64bc875437df75f8f46dfd427801e97e0575f8ea551348f4d6aff57d67362812",
     "alloy-operator@0.6.3": "sha256:077934d4ad137916598674f65b64a163da66330699d9f455ead88f830a46be4d",
     "alloy-operator@0.7.0": "sha256:7038265d50937835e998567db9275a411fcdfa46432bdc4e1afcfee6c3673d36",
@@ -27,6 +28,7 @@
     "alloy@1.15.0": "sha256:2ecc96c05004cc01a45ab23cb390194ad5259ec9d02b42bf148d4468d013aaa3",
     "alloy@1.16.0": "sha256:efb95c875245af3c73a93b50331dfcece7cd573d5f788d934748a741c9c1747a",
     "alloy@1.16.1": "sha256:8824f0eef40576212d2ad7dc4cfc08ffe6423e768354ce057b71406d172a107b",
+    "alloy@1.17.0": "sha256:e2af4b49a3daac2ef6710c3ee77ea05bee785aa994964b808648a16a90c0147b",
     "beyla@1.16.10": "sha256:f404a525451c1b36ab0a8a98560e20fc4af70f59016518d414ce5fed367855e2",
     "beyla@1.16.11": "sha256:15bfdc617cfb5b58d373f1b28fd3ec63a37a3ce5ba6400ae7b714b35f5aaad61",
     "beyla@1.16.15": "sha256:7723f0fe4c7544628434878c8f1f3329f6c750578b2f91799f6be952f85e3ff2",
@@ -127,6 +129,7 @@
     "rollout-operator@0.54.0": "sha256:4eaf36e8c21ce61ae25f6a0913bf67bb686bea29cc916c30bdc259a80d11560c",
     "rollout-operator@0.55.0": "sha256:912477d906e3d8fb7a902156faee882447eb6b5d8465e8e73fff69b9b6a7fd18",
     "rollout-operator@0.56.0": "sha256:769c386eed8bc3f73fbb6b17ef3234847303ee1a850add7f4fafdb581a41e62d",
+    "rollout-operator@0.57.0": "sha256:e30dca45be60e2a641cae5a422a15fe2c3524ac9936e8510a600f7a211ca3f00",
     "snyk-exporter@0.1.0": "sha256:13bf321237af9d0d8c2203726a387f2602a2557a0fbc39c500da5e619929f298",
     "synthetic-monitoring-agent@1.2.1": "sha256:de946c8101727ee234cf8a1a19bb89d07d528ba0f6705d4224bcc07aadd43d2d",
     "synthetic-monitoring-agent@2.0.0": "sha256:8c9c4f43bf0f9818b410da71ed89cd421ca5ba398b63e9853b642677db55ff8c",
