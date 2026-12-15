@@ -64,6 +64,7 @@
     "fairwinds-insights@11.18.1": "sha256:8b2e89d0563f640e88466584aa54884995862a20eb62146bdf49a2b35926b9b8",
     "fairwinds-insights@11.18.2": "sha256:47c7304c41a4bc4596c9d8db292b2394720d67c5c28aa797aa36b954b35d100d",
     "fairwinds-insights@11.18.3": "sha256:a63f032900f0f9bf8b47f9eed9dbcc07651f2d9129842315b6ea48967c1bae2e",
+    "fairwinds-insights@11.18.4": "sha256:309fd0223e9911e13eff30621a4bb9233a1795af02b2f2a71516a287cd4181f5",
     "fairwinds-insights@11.2.0": "sha256:bad8097dd41eb1777bd77706a3d2995aa713bc18ec6affa467ffe5268e09fb08",
     "fairwinds-insights@11.3.0": "sha256:2e4b1374ad2bbf41c7bcca0cdfb6ae61edbbfbf4fdd4ae47c07c6a0d123baafe",
     "fairwinds-insights@11.3.1": "sha256:f86c4fd7afb38e1516e5a1d62bb497a6d8e575c5928ef584b88ac35ce4880edb",
@@ -111,6 +112,7 @@
     "goldilocks@11.3.0": "sha256:07dabc86c98627aa3c7e6055303e202b665d8ff13ca7a14fd8dabd323e86e81a",
     "goldilocks@11.3.1": "sha256:884f81fa1dbdc3034d654df4648eb9802e88a0c3046592b089cc7918e2385188",
     "goldilocks@11.3.2": "sha256:15dc3e804f77266e2d7a77e4c0afff0a0816c3b407c70e1cd05a9244fe3ab427",
+    "goldilocks@11.3.3": "sha256:029cc84f7c98f1d7b575a040376e42414c8e50ce7b528d753c499cdbebe4be47",
     "helm-release-pruner@4.1.0": "sha256:c02be76e60511d99c7174d5679b8dc392417f5f7eb6aa7b28a4079c21ae36a72",
     "helm-release-pruner@4.1.1": "sha256:e4bbd5bf8c311b99db6b4c043b0d6c93a0ec0f2c08578b19ca56bd3f806286c3",
     "helm-release-pruner@4.1.2": "sha256:3ded2a165d69ecbdaec4af8bef8b584baf728e8c43ee2d21c2671c1c47d081dd",
@@ -191,6 +193,7 @@
     "insights-agent@6.37.2": "sha256:2406baeb624dae19ab87614530f32f1c861842ed82cfbe405ee71ee47e2a5fff",
     "insights-agent@6.38.0": "sha256:20ff00107b0df79eac88e2815af321ad520ec55e038a12ddd48798559b3cf508",
     "insights-agent@6.39.0": "sha256:b194e21e746a99c3c910e2dbb696069326f12494ac61916af1b034290d2766c7",
+    "insights-agent@6.39.1": "sha256:96b68559c3d5c13268c283e17205e9eb81c110f6b7234ec066eb1cb5b7b052c8",
     "insights-agent@6.4.0": "sha256:54a2003b7ef0a0bfbaee720bb25dee575dbadf0f27bea148250a4372ef307be6",
     "insights-agent@6.5.0": "sha256:cc795bd9d9e6a80ebfa35570202279cfda37c9cc68fbf7dbfb1384cef1cb7fe7",
     "insights-agent@6.6.0": "sha256:3fd7d6e6678c31d3e9b6e8f43e13061717b31981191b413c332bbc71bb49a62c",
@@ -203,7 +206,8 @@
     "vpa@5.0.1": "sha256:62e23fc4dc307ae8989e7020da800d029783391e316f19fb95a250e441abe2a4",
     "vpa@5.1.0": "sha256:ad3e6619403b6b1e65a5afa84de837ac1995ebe72014e89e3f6b6195a988a166",
     "vpa@5.2.0": "sha256:9fc619075b6c893056d28e53b88e18bc6151d64811d8c6fe0aceb08cea1d3481",
-    "vpa@5.2.1": "sha256:0238cc4d4688b0058c2291f047336892e3e4f708e35991e245ef95df535ceeae"
+    "vpa@5.2.1": "sha256:0238cc4d4688b0058c2291f047336892e3e4f708e35991e245ef95df535ceeae",
+    "vpa@5.2.2": "sha256:89678d3bf7a175f96aa90d03abef4a376884229e63858c808b5a426f0c0a5a10"
   },
   "skipped": [
     "astro@1.0.1",
