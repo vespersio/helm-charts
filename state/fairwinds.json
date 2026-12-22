@@ -75,6 +75,8 @@
     "fairwinds-insights@11.2.0": "sha256:bad8097dd41eb1777bd77706a3d2995aa713bc18ec6affa467ffe5268e09fb08",
     "fairwinds-insights@11.20.0": "sha256:91a08a4df780fa41171b31fc29cd098e57ce142662f3a959fb8d956006955f0b",
     "fairwinds-insights@11.21.0": "sha256:9b5405a2d0facd92f7df8709844c4c2f57dea36727386c1281b20a08233dbab2",
+    "fairwinds-insights@11.21.1": "sha256:b7afd1ee1d2c2d0c1e68624e452a254e5d65856f0f6d0210657f37c57ffd698b",
+    "fairwinds-insights@11.21.2": "sha256:25c63da92151a1a315d549d05c6389a7bd42878d0d8dd58757ee1a04708851c4",
     "fairwinds-insights@11.3.0": "sha256:2e4b1374ad2bbf41c7bcca0cdfb6ae61edbbfbf4fdd4ae47c07c6a0d123baafe",
     "fairwinds-insights@11.3.1": "sha256:f86c4fd7afb38e1516e5a1d62bb497a6d8e575c5928ef584b88ac35ce4880edb",
     "fairwinds-insights@11.3.2": "sha256:563d5a51554fb10cba0c8df3b37f60fcf81c142abc21ca065df94ce5c03f89d7",
@@ -212,6 +214,9 @@
     "insights-agent@6.41.0": "sha256:15e8d0b6411655fd26a58fece52cc53d6806f099e214fe12eccc6005f47027a0",
     "insights-agent@6.42.0": "sha256:6880f65cb1937c083c0ddbaa72643d538d84d35cbafa8204be914e5ae084a286",
     "insights-agent@6.42.1": "sha256:4fdcfef554f34c344e6b4f9a6d9f520543841b40650504d2079d3ee0c4aa7ffd",
+    "insights-agent@6.42.2": "sha256:91707fe6c0a5ad8a25b772d718fd80ff1908daa9693c405c130256a8696dfc68",
+    "insights-agent@6.42.3": "sha256:851d0b3f4bd881cdcc852df6642a6d53bef1757c2c2e19c07d6ec0253dbcbe5b",
+    "insights-agent@6.43.0": "sha256:f4e3e34a1642e6664bb107dc6bfb545f64acb41821ef3b607dd21de7c1ccc9f3",
     "insights-agent@6.5.0": "sha256:cc795bd9d9e6a80ebfa35570202279cfda37c9cc68fbf7dbfb1384cef1cb7fe7",
     "insights-agent@6.6.0": "sha256:3fd7d6e6678c31d3e9b6e8f43e13061717b31981191b413c332bbc71bb49a62c",
     "insights-agent@6.7.0": "sha256:880fe128af900bc017afc91202975afeb0639274afcdd862da5a9ecf96e517e5",
@@ -225,7 +230,8 @@
     "vpa@5.1.0": "sha256:ad3e6619403b6b1e65a5afa84de837ac1995ebe72014e89e3f6b6195a988a166",
     "vpa@5.2.0": "sha256:9fc619075b6c893056d28e53b88e18bc6151d64811d8c6fe0aceb08cea1d3481",
     "vpa@5.2.1": "sha256:0238cc4d4688b0058c2291f047336892e3e4f708e35991e245ef95df535ceeae",
-    "vpa@5.2.2": "sha256:89678d3bf7a175f96aa90d03abef4a376884229e63858c808b5a426f0c0a5a10"
+    "vpa@5.2.2": "sha256:89678d3bf7a175f96aa90d03abef4a376884229e63858c808b5a426f0c0a5a10",
+    "vpa@5.2.3": "sha256:f682a37648344f12d2c12d1fecee2c234cfcfc74b1bcda6a9d0b249f36c7a8a7"
   },
   "skipped": [
     "astro@1.0.1",
