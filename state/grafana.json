@@ -139,6 +139,7 @@
     "synthetic-monitoring-agent@2.0.2": "sha256:5b6d680bc9059e3df023e952c24dd9e1833555fc75eef05cd6ddeb56bec63c8f",
     "synthetic-monitoring-agent@2.0.3": "sha256:08110514d47585119b0dbc13fe5f1146e2b5f97c72f581c0f1e2c4414c005017",
     "synthetic-monitoring-agent@2.0.4": "sha256:e56ba87b726e932cfcbce64b57689c298b9e2db3b8ce21f9cc77857c41d9b230",
+    "synthetic-monitoring-agent@2.0.5": "sha256:8f372928ebb075d7f5c6d1939550b75e1157bcf795ef3f5b5eb72b685e1bc974",
     "tempo-distributed@1.61.3": "sha256:6db30e45043140b66ba8f4655dd93e175c0c80d30fe26b5b12dd7caa56c8a93b",
     "tempo-vulture@0.10.1": "sha256:5cbd3d12d189fd0bc3bec58dcf8d62de256c72ddd2ba44554b1892b283959a08",
     "tempo@1.24.4": "sha256:f1f6e318d5bca3b5097cb676077796cdf8135beb2c1f71c4d14614ccf9b0081b"
