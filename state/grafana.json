@@ -105,6 +105,7 @@
     "mimir-distributed@6.2.1": "sha256:20ad72a2d365adc876418a835720f0a0e8a7de9d26acd1310d122c9b9c05ea9f",
     "mimir-distributed@6.2.2": "sha256:1bdf72185d42edc4a68589247011cb8c26dcde928f3878e07d6631868d151a52",
     "mimir-distributed@6.2.3": "sha256:3793f0d0fbe6a4ee8ba3a9c7f88e858cfa5864d0926ee61e729e1f2200a06e63",
+    "mimir-distributed@6.2.4": "sha256:3fb238d9881dd2f4f88326b00c8e859962003497e5b1c34f14ca9dee400c26b5",
     "mimir-openshift-experimental@2.1.0": "sha256:6b7bacc82b42de36ffe423431088aeabf51af00d31fe144cd3bc06ee0bddd866",
     "oncall@1.16.5": "sha256:7bca60cf446d1963f403f86aa5eafe14020dc8cc9711a664c3917a7d8e437bdc",
     "pdc-agent@0.2.0": "sha256:2303a5f35b28e3e59fd3b709f1cb28b6796259087e527f1c90211ea58d7b8045",
